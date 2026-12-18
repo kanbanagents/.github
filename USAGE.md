@@ -91,7 +91,8 @@ An admin adds people under **Users**. Each person has one of three roles:
 
 **Views:**
 - Admins can switch to any user's view.
-- Allocators see their own cards plus the cards allocated to reviewers.
+- Allocators see only the cards they own (the cards they're working on), including in reviewers'
+  views.
 - Reviewers see only the cards allocated to them.
 
 ---
@@ -133,6 +134,20 @@ and cards that are with you are outlined.
 3. When the rework is done, the card stays with the allocator, who decides what happens next:
    more work, another review, or Done.
 
+**Comments.** Anyone who can see a card, reviewers included, can add a comment at any time
+without passing the card on. Comments are for the people working on the card; the agent doesn't
+see them. The agent only receives the comment a reviewer writes when **returning** a card.
+
+**Revert.** A reviewer can click **↩ Revert card** (click twice to confirm) to hand a card back
+and leave it, with an optional comment. They stop being its reviewer, so the card disappears from
+their view; from then on only admins and the allocator working on it see it. The card stays in its
+panel and the agent is not involved. The allocator can later pass it to a reviewer again.
+
+**Handing a card to another allocator.** An allocator (or admin) holding a card can also pass it
+to another allocator. The receiver becomes the card's **owner**, the allocator working on it: it
+leaves the sender's view and appears in the receiver's. Its reviewer assignment is cleared so the
+new owner decides who reviews it. The owner is the one who approves the agent's commands on it.
+
 Every pass requires a comment. The full chain (who passed to whom, the comment and the time) is
 kept on the card under **Comments & hand-offs**. Only the holder or an admin can pass a card on.
 
@@ -142,6 +157,8 @@ kept on the card under **Comments & hand-offs**. Only the holder or an admin can
   scroll on their own.
 - Right side: the **chat** with the agent.
 - A pulsing **green dot** on a card means the agent replied and you haven't opened the card yet.
+- A pulsing **amber dot** means someone else commented on the card or passed it on since you last
+  opened it.
 
 ### Right-click menu
 
@@ -237,9 +254,12 @@ expire after 15 minutes.
   `nohup ./server > server.log 2>&1 &`. The agent is told to do this.
 - A command still running at the time limit is stopped, together with everything it started.
 
-**Reviewers ask, allocators change.** When only reviewers are waiting for an answer, the agent
-gets read-only tools: it can explain and inspect, but not change anything. Review feedback
+**Reviewers ask, allocators change.** When only reviewers are waiting for an answer, the board
+tells the runner to give the agent read-only tools: it can explain and inspect, but not change anything. Review feedback
 that should change the work goes in the comment when the reviewer **returns** the card.
+
+After upgrading the board, restart your runners too: the board refuses work to runners that
+still run older code, so its rules always apply.
 
 Give each runner its own workspace folder, for example `~/agent-workspace`, rather than your
 home or Desktop folder.
@@ -264,6 +284,7 @@ automatically, so back it up first.
 
 | Symptom | Cause and fix |
 |---|---|
+| The runner stops with "runner … is outdated", or ⚙ Runners shows **OUTDATED runner** | The board was upgraded and the runner is still running older code. Restart the runner with the current executable. |
 | The chat says "*runner* is offline" | The runner isn't running or can't reach `KANBAN_SERVER`. Start it, and check its console. |
 | The agent stays on "working…" | Check the runner console. Some models hang when tools are offered; try another model. `LLM_TIMEOUT_SECS` limits the wait. |
 | "Please pass a valid API key" | `LLM_API_KEY` isn't set in the terminal where the runner was started. |
