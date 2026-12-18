@@ -81,7 +81,9 @@ take precedence over `KANBAN_ADDR`.
 
 ## 3. People and roles
 
-An admin adds people under **Users**. Each person has one of three roles:
+An admin adds people under **Users**. Everyone can change their own password with **🔑 Password**
+(this signs out their other sessions), and admins can reset anyone else's under **Users → Reset
+password**. Each person has one of three roles:
 
 | Role | What they do |
 |---|---|
@@ -293,7 +295,7 @@ automatically, so back it up first.
 | "Please pass a valid API key" | `LLM_API_KEY` isn't set in the terminal where the runner was started. |
 | The agent says it can't create files | Start the runner with `RUNNER_WORKSPACE`. |
 | A command is waiting | It needs **Approve & run** from an admin or the card's allocator. |
-| Forgot the admin password | There is no password reset yet. If no admin can log in, back up the database and start with a fresh one (a new `KANBAN_DB` path). |
+| Forgot a password | An admin can set a new one under **Users → Reset password**. If no admin can log in, back up the database and start with a fresh one (a new `KANBAN_DB` path). |
 
 ---
 
