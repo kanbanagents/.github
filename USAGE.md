@@ -118,7 +118,10 @@ Create a card with **+ New card**, or by right-clicking the board:
 - **Description**, for people.
 - **Initial prompt**, for the agent.
 - **Priority**
-- **Allocate to**: the reviewer the card goes to, with an optional comment.
+- **Allocate to**: who the card goes to, with an optional comment:
+  - a **reviewer**, who reviews it while you stay its owner;
+  - an **allocator or admin**, who takes it over and becomes its owner (it leaves your view);
+  - nobody, to keep the card yourself.
 - **Runner**: the agent that will work on the card.
 - **Panel**: put the card in **Todo** to have the agent start right away.
 

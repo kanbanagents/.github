@@ -27,8 +27,8 @@
 ### Highlights
 
 - 🧑‍🤝‍🧑 **Built for teams.** Admins, allocators and reviewers each see the view their role needs.
-- 🔁 **Hand-offs with comments.** Cards pass between people with a comment each time, so the
-  full conversation stays on the card.
+- 🔁 **Hand-offs with comments.** Allocate a card to a reviewer, or hand it to another allocator
+  to take over. Every pass carries a comment, so the full conversation stays on the card.
 - 🤖 **Any model.** Works with any OpenAI-compatible API: OpenAI, Gemini, OpenRouter, Groq,
   Ollama, vLLM and others.
 - 🛠️ **Agents with tools, under supervision.** Agents can work with files and git inside a
