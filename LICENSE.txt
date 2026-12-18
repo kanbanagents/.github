@@ -1,0 +1,37 @@
+KanbanAgents Freeware License
+
+Copyright (c) 2026 AdroitAlgos (Rahul Sen). All rights reserved.
+
+KanbanAgents (the "Software") is distributed as executable files only. It is
+free to use.
+
+1. Use. You may install and use the Software free of charge, for personal or
+   commercial purposes, on any number of machines.
+
+2. Redistribution. You may copy and share the Software free of charge, only in
+   its original, unmodified form, together with this license file.
+
+3. Restrictions. You may not sell the Software; modify, decompile, disassemble
+   or reverse engineer it, except where applicable law expressly permits this
+   despite this restriction; or remove or alter this license or any copyright
+   notice.
+
+4. Ownership. The Software is licensed, not sold. AdroitAlgos (Rahul Sen)
+   keeps all rights, title and interest in the Software, including its source
+   code, which is not distributed.
+
+5. Your data and actions. Data you store with the Software stays yours. You are
+   responsible for the language models, API keys and agent tools you connect,
+   and for the commands you approve the agents to run.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+7. Limitation of liability. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS
+   USE, INCLUDING ACTIONS TAKEN BY AI AGENTS RUN THROUGH IT.
+
+8. Termination. This license ends automatically if you break its terms; you
+   must then stop using the Software and delete your copies.
